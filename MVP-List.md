@@ -4,7 +4,7 @@ Netmov, a Netflix clone, is a streaming service that allows people to watch movi
 
 ### 1. Hosting on Heroku (10/12/2020, 1 day)
 
-### 2. New account creation, login, and guest/demo login (10/13/2020, 2 days)
+### 2. User Authentication (10/13/2020, 2 days)
   + Users can sign up, sign in, log out
   + Users can use a demo login to try the site
   + Users can't use certain features without logging in (viewing the movies, adding movies to a list)
