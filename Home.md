@@ -1,4 +1,7 @@
-## Welcome to the Netmov wiki!
+## Welcome to the Kineto wiki!
+
+[Kineto Live]()
 
 Contents: 
-* [[MVP List|MVP List]]
++ [MVP list](mvp-list)
++ [Schema](schema)
