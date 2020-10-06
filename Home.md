@@ -1,7 +1,8 @@
-## Welcome to the Kineto wiki!
+Welcome to the Kineto wiki!
+
+# Kineto Design Documents
 
 [Kineto Live]()
-
-Contents: 
+ 
 + [MVP list](mvp-list)
 + [Schema](schema)
