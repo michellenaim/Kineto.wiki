@@ -70,7 +70,8 @@
 | `user_id`     | integer   | not null, indexed, foreign key |
 | `movie_id`    | integer   | not null, indexed, foreign key |
 
-- index on `user_id`
 - `user_id` references user
-- index on `movie_id`
 - `movie_id` references movies
+- index on `[:user_id, :movie_id], unique: true`
+
+// We don't need a separate index for user_id or movie_id because the first index adds it for us.
