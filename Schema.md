@@ -16,30 +16,31 @@
 
 ## `movies`
 
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| title       | string    | not null, indexed     |
-| description | string    | not null              |
-| genre_id    | integer   | not null, indexed     |
-| year        | integer   | not null              |
-| rating      | string    | not null              |
-| runtime     | integer   | not null              |
-| url         | string    | not null              |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
+| column name | data type | details                       |
+|-------------|-----------|-------------------------------|
+| id          | integer   | not null, primary key         |
+| title       | string    | not null, indexed             |
+| description | string    | not null                      |
+| genre_id    | integer   | not null, indexed, foreign key|
+| year        | integer   | not null                      |
+| rating      | string    | not null                      |
+| runtime     | integer   | not null                      |
+| url         | string    | not null                      |
+| created_at  | datetime  | not null                      |
+| updated_at  | datetime  | not null                      |
 
 - index on `title`
 - index on `genre_id`
+- `genre_id` references genres
 
 ## `castings`
 
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| movie_id    | integer   | not null, indexed     |
-| people_id   | integer   | not null, indexed     |
-| role        | string    | not null              |
+| column name | data type | details                       |
+|-------------|-----------|-------------------------------|
+| id          | integer   | not null, primary key         |
+| movie_id    | integer   | not null, indexed, foreign key|
+| people_id   | integer   | not null, indexed, foreign key|
+| role        | string    | not null                      |
 
 - index on `movie_id`
 - `movie_id` references movies
@@ -63,11 +64,11 @@
 
 ## `lists`
 
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| user_id     | integer   | not null, indexed     |
-| movie_id    | integer   | not null, indexed     |
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| user_id     | integer   | not null, indexed, foreign key |
+| movie_id    | integer   | not null, indexed, foreign key |
 
 - index on `user_id`
 - `user_id` references user
