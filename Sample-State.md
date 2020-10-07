@@ -40,6 +40,20 @@
         email: "blue_dino@hotmail.com",
       }
     },
+    genre: {
+      1: {
+        id: 1,
+         name: "Horror",      
+      },
+      2: {
+        id: 2,
+         name: "Romance",      
+      },
+      3: {
+        id: 3,
+         name: "Comedy",      
+      },
+    }
   },
   ui: {
     loading: true/false
