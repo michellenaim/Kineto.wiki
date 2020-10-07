@@ -6,3 +6,4 @@ Welcome to the Kineto wiki!
  
 + [MVP list](mvp-list)
 + [Schema](schema)
++ [Sample State](sample-state)
