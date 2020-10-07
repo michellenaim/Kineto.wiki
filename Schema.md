@@ -21,7 +21,6 @@
 | `id`          | integer   | not null, primary key         |
 | `title`       | string    | not null, indexed             |
 | `description` | string    | not null                      |
-| `genre_id`    | integer   | not null, indexed, foreign key|?????????????????????????????????????
 | `year`        | integer   | not null                      |
 | `rating`      | string    | not null                      |
 | `runtime`     | integer   | not null                      |
