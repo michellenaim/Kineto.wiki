@@ -30,7 +30,6 @@
 
 - index on `title`
 - index on `genre_id`
-- `genre_id` references genres
 
 ## `genre`
 
