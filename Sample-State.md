@@ -8,7 +8,8 @@
         description: "FBI trainee Clarice Starling ventures into a maximum-security asylum to pick the diseased brain of Hannibal Lecter, a psychiatrist turned cannibal.",
         year: 1991, 
         rating: "R", 
-        runtime: "1h58", 
+        runtime: "1h58",
+        genre_id:  
         url: "https://www.youtube.com/watch?v=W6Mm8Sbe__o&ab_channel=MovieclipsClassicTrailers", 
       },
       2: {
@@ -47,11 +48,54 @@
       },
       2: {
         id: 2,
-         name: "Romance",      
+         name: "Thriller",      
       },
       3: {
         id: 3,
-         name: "Comedy",      
+         name: "Drama",      
+      },
+      4: {
+        id: 4,
+         name: "Fiction",      
+      },
+    }
+    moviegenre: {
+      1: {
+        id: 1,
+        genreId: 1, 
+        movieId: 1,
+      },
+      2: {
+        id: 2,
+        genreId: 2, 
+        movieId: 1,
+      },
+      3: {
+        id: 3,
+        genreId: 4, 
+        movieId: 2,
+      },
+      4: {
+        id: 4,
+        genreId: 3, 
+        movieId: 3,
+      },
+    }
+    list: {
+      1: {
+        id: 1,
+        userId: 11, 
+        movieId: 3,
+      },
+      2: {
+        id: 1,
+        userId: 11, 
+        movieId: 2,
+      },
+      3: {
+        id: 3,
+        userId: 25, 
+        movieId: 1,
       },
     }
   },
@@ -61,6 +105,6 @@
   errors: {
     login: ["Incorrect email/password combination"],
   },
-  session: { currentUserId: 25 }
+  session: { currentUserId: 25 } === Do I need to add a curredListId too??
 }
 ```
