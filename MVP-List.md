@@ -21,7 +21,18 @@ Netmov, a Netflix clone, is a streaming service that allows people to watch movi
   + Logged in users can search for movies by title
 
 ### 6. My List CRUD (10/21/2020, 2 days)
-  + Logged in users can add/remove movies to their personal list
-  + Logged in users have a private dashboard of movies reflecting their list
+  + Logged in users can create a personal list (CREATE)
+  + Logged in users have a private dashboard of movies reflecting their list (READ)
+  + Logged in users can add movies to their personal list (UPDATE)
+  + Logged in users can delete movies from their personal list (DELETE)
   
 ### 7. Production README (10/23/2020, 0.5 days)
+
+***
+
+## Bonus:
+
+### 8. Profiles
+   + Logged in users can create multiple profiles
+   + Logged in users can choose a profile from the profiles they created
+   + Logged in users will have a different list depending on which profile they enter
