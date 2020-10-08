@@ -14,11 +14,11 @@
 + `DELETE /api/session` - log out
 
 ### `chirps`
-+ `GET /api/chirps` - returns relevant chirps (filtered by `data`/`params`)
-+ `GET /api/chirps/:id` - returns chirp
-+ `POST /api/chirps` - creates a chirp
-+ `PATCH /api/chirps/:id` - edit a chirp
-+ `DELETE /api/chirps/:id` - remove a chirp
++ `GET /api/list` - returns relevant chirps (filtered by `data`/`params`)
++ `GET /api/list/:id` - returns chirp
++ `POST /api/list` - creates a chirp
++ `PATCH /api/list/:id` - edit a chirp
++ `DELETE /api/list/:id` - remove a chirp
 
 ### `likes`
 + `POST /api/chirps/:chirp_id/likes` - like a chirp
