@@ -11,7 +11,7 @@ The components are organized as follows:
 The following routes, defined in `App`, will render components between `NavBar` and `Footer`.
 
 + `/`
-  + `Splash`
+  + `Home Page`
 + `/login`
   + `SessionForm`
 + `/signup`
@@ -19,7 +19,7 @@ The following routes, defined in `App`, will render components between `NavBar` 
 + `/browse`
   + `MovieIndex`
     + `MovieIndexItem`
-+ `users/:userId/list`
++ `/list`
   + `ListIndex`
     + `ListIndexItem`
 + `/browse/genres`
