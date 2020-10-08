@@ -105,6 +105,6 @@
   errors: {
     login: ["Incorrect email/password combination"],
   },
-  session: { currentUserId: 25 } === Do I need to add a curredListId too??
+  session: { currentUserId: 25 }
 }
 ```
