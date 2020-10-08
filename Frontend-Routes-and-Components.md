@@ -19,7 +19,7 @@ The following routes, defined in `App`, will render components between `NavBar` 
 + `/browse`
   + `MovieIndex`
     + `MovieIndexItem`
-+ `/list`
++ `/mylist`
   + `ListIndex`
     + `ListIndexItem`
 + `/browse/genres`
