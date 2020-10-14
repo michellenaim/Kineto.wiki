@@ -8,8 +8,7 @@
         description: "FBI trainee Clarice Starling ventures into a maximum-security asylum to pick the diseased brain of Hannibal Lecter, a psychiatrist turned cannibal.",
         year: 1991, 
         rating: "R", 
-        runtime: "1h58",
-        genre_id:  
+        runtime: "1h58", 
         url: "https://www.youtube.com/watch?v=W6Mm8Sbe__o&ab_channel=MovieclipsClassicTrailers", 
       },
       2: {
