@@ -42,8 +42,8 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| genre_id    | integer   | not null, indexed     |
-| movie_id    | integer   | not null, indexed     |
+| genre_id    | integer   | not null, indexed, foreign key    |
+| movie_id    | integer   | not null, indexed, foreign key     |
 
 - index on `movie_id`
 - `movie_id` references movies
