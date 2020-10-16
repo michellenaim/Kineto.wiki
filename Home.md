@@ -2,7 +2,7 @@ Welcome to the Kineto wiki!
 
 # Kineto Design Documents
 
-[Kineto Live]()
+[Kineto Live](https://kineto-app.herokuapp.com/)
  
 + [MVP list](mvp-list)
 + [Schema](schema)
